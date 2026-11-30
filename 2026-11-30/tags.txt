@@ -2,7 +2,7 @@
 タロット
 AI占い
 今日の運勢
-Wheel of Fortune
-The Devil
-The World
+The Tower
+The Magician
+The Emperor
 健康運
