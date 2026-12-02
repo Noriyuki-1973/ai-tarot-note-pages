@@ -2,7 +2,7 @@
 タロット
 AI占い
 今日の運勢
-The Lovers
-The Devil
-Justice
+The Fool
+Wheel of Fortune
+Death
 仕事運
