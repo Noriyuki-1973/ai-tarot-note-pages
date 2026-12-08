@@ -2,7 +2,7 @@
 タロット
 AI占い
 今日の運勢
-The Empress
-Wheel of Fortune
-Death
-仕事運
+The World
+The Tower
+The Emperor
+健康運
