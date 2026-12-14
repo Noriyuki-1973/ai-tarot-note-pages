@@ -2,7 +2,7 @@
 タロット
 AI占い
 今日の運勢
-Hanged Man
-Temperance
-The Star
-仕事運
+The Fool
+Judgement
+The Hermit
+恋愛運
