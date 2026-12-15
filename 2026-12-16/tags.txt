@@ -2,7 +2,7 @@
 タロット
 AI占い
 今日の運勢
-The Fool
-Judgement
-The Hermit
-恋愛運
+Strength
+Justice
+The Emperor
+健康運
