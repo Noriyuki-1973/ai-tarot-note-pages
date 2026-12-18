@@ -2,7 +2,7 @@
 タロット
 AI占い
 今日の運勢
-The World
-The Star
-The Magician
+The Tower
+The High Priestess
+The Hierophant
 仕事運
