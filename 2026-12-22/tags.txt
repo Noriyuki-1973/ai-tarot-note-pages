@@ -2,7 +2,7 @@
 タロット
 AI占い
 今日の運勢
-The Hermit
-The Lovers
-Judgement
-金運
+The Hierophant
+The Sun
+Death
+仕事運
