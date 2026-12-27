@@ -2,7 +2,7 @@
 タロット
 AI占い
 今日の運勢
-The Star
-The Sun
-The Magician
-恋愛運
+Temperance
+The Lovers
+Justice
+仕事運
