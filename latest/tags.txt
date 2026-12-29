@@ -2,7 +2,7 @@
 タロット
 AI占い
 今日の運勢
-The Star
-Death
-The Sun
+The World
+The Moon
+Judgement
 恋愛運
